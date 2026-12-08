@@ -5,11 +5,11 @@
 class Toki < Formula
   desc "Helfer-Dienst für Toki, dein Schreibtischtier: Freigaben für Claude Code am Gerät"
   homepage "https://github.com/dbackhove/homebrew-tap"
-  version "0.1.0"
+  version "0.1.1"
   depends_on :macos
 
-  url "https://github.com/dbackhove/homebrew-tap/releases/download/v0.1.0/toki_0.1.0_darwin_universal.tar.gz"
-  sha256 "538fae5900594721ad7dda28a4a60d31c85e2dc8335629b7916c4245ae22c4e6"
+  url "https://github.com/dbackhove/homebrew-tap/releases/download/v0.1.1/toki_0.1.1_darwin_universal.tar.gz"
+  sha256 "91e731f51711d569b0734235633b81f3def5f4f86d826e41acc8b3501fe1ec04"
 
   define_method(:install) do
     bin.install "toki"
